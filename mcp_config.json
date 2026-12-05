@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "gemini-voice-mic": {
+      "command": "agy-node",
+      "args": [
+        "mcp/server.js"
+      ]
+    }
+  }
+}

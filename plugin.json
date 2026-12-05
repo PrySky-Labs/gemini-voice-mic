@@ -1,0 +1,18 @@
+{
+  "name": "gemini-voice-mic",
+  "displayName": "Antigravity Voice Mic",
+  "version": "1.2.2",
+  "description": "Zero-dependency local voice dictation & audio transcription MCP server in 100+ languages with workspace filename spelling hints and Clean-Takes mode.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "PrySky Labs",
+    "url": "https://prysky.com"
+  },
+  "homepage": "https://prysky.com",
+  "repository": "https://github.com/PrySky-Labs/gemini-voice-mic",
+  "suggestedPrompts": [
+    "Check my Voice Mic recorder status and workspace vocabulary hints",
+    "Record a 10-second voice prompt from my microphone and transcribe it cleanly",
+    "Transcribe a voice note file into English technical instructions"
+  ]
+}
