@@ -1,8 +1,8 @@
 {
-  "name": "gemini-voice-mic",
-  "displayName": "Antigravity Voice Mic",
-  "version": "1.2.2",
-  "description": "Zero-dependency local voice dictation & audio transcription MCP server in 100+ languages with workspace filename spelling hints and Clean-Takes mode.",
+  "name": "voice-mic",
+  "displayName": "Voice Mic",
+  "version": "1.2.3",
+  "description": "Zero-dependency local voice dictation & audio transcription MCP server in any language with workspace filename spelling hints and Clean-Takes mode.",
   "logo": "assets/logo.svg",
   "author": {
     "name": "PrySky Labs",

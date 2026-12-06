@@ -1,14 +1,14 @@
 {
-  "name": "gemini-voice-mic",
-  "version": "1.2.2",
-  "description": "Gemini Voice Mic — Zero-dependency local voice dictation & audio transcription MCP server in 100+ languages with workspace filename spelling hints and Clean-Takes mode. (by PrySky Labs).",
-  "contextFileName": "rules/GEMINI.md",
-  "mcpServers": {
-    "gemini-voice-mic": {
-      "command": "node",
-      "args": [
-        "${extensionPath}/mcp/server.js"
-      ]
-    }
-  }
+    "name":  "gemini-voice-mic",
+    "version":  "1.2.3",
+    "description":  "Voice Mic — Zero-dependency local voice dictation \u0026 audio transcription MCP server in any language with workspace filename spelling hints and Clean-Takes mode (by PrySky Labs).",
+    "contextFileName":  "rules/GEMINI.md",
+    "mcpServers":  {
+                       "voice-mic":  {
+                                         "command":  "node",
+                                         "args":  [
+                                                      "${extensionPath}/mcp/server.js"
+                                                  ]
+                                     }
+                   }
 }

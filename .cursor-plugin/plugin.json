@@ -1,8 +1,8 @@
 {
-  "name": "gemini-voice-mic",
-  "displayName": "Cursor Voice Mic",
-  "description": "Zero-dependency local voice dictation & audio transcription MCP server in 100+ languages with workspace filename spelling hints and Clean-Takes mode.",
-  "version": "1.2.2",
+  "name": "voice-mic",
+  "displayName": "Voice Mic",
+  "description": "Zero-dependency local voice dictation & audio transcription MCP server in any language with workspace filename spelling hints and Clean-Takes mode.",
+  "version": "1.2.3",
   "author": {
     "name": "PrySky Labs",
     "url": "https://prysky.com"
@@ -16,8 +16,7 @@
     "voice-mic",
     "speech-to-text",
     "dictation",
-    "claude-voice",
-    "cursor-voice",
+    "voice-input",
     "mcp"
   ],
   "mcpServers": "./.cursor-plugin/mcp.json"

@@ -1,6 +1,6 @@
 ---
 name: voice-mic
-description: Capture voice prompts from the local microphone or transcribe audio files in 100+ languages with automatic workspace filename spelling hints and optional translation to English.
+description: Capture voice prompts from the local microphone or transcribe audio files in any language with automatic workspace filename spelling hints and optional translation to English.
 ---
 
 # Voice Mic (PrySky Labs)

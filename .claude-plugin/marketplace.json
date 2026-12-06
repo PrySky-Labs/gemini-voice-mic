@@ -1,16 +1,16 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "prysky-labs",
-  "description": "PrySky Labs plugins for Claude Code — Claude Code Voice Mic.",
+  "description": "PrySky Labs plugins for Claude Code — Voice Mic (zero-dependency local voice dictation & audio transcription).",
   "owner": {
     "name": "PrySky Labs",
     "url": "https://prysky.com"
   },
   "plugins": [
     {
-      "name": "gemini-voice-mic",
-      "description": "Claude Code Voice Mic — Zero-dependency local voice dictation & audio transcription MCP server in 100+ languages with workspace filename spelling hints and Clean-Takes mode.",
-      "version": "1.2.2",
+      "name": "voice-mic",
+      "description": "Voice Mic — Zero-dependency local voice dictation & audio transcription MCP server in any language with workspace filename spelling hints and Clean-Takes mode.",
+      "version": "1.2.3",
       "author": {
         "name": "PrySky Labs",
         "url": "https://prysky.com"

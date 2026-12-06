@@ -2,7 +2,7 @@
 'use strict';
 const fs = require('fs');
 const core = require('../lib/voice-core');
-const SERVER_INFO = { name: 'gemini-voice-mic', version: '1.2.2' };
+const SERVER_INFO = { name: 'voice-mic', version: '1.2.3' };
 const TOOLS = [
   {
     name: 'voice_mic_status',
@@ -11,7 +11,7 @@ const TOOLS = [
   },
   {
     name: 'voice_mic_transcribe_file',
-    description: 'Transcribe a local audio recording (.wav, .mp3, .webm, .m4a, .ogg) in 100+ languages with workspace filename spelling hints and optional translation to English.',
+    description: 'Transcribe a local audio recording (.wav, .mp3, .webm, .m4a, .ogg) in any language with workspace filename spelling hints and optional translation to English.',
     inputSchema: {
       type: 'object',
       properties: {

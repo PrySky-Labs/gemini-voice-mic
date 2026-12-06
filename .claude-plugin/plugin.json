@@ -1,7 +1,7 @@
 {
-  "name": "gemini-voice-mic",
-  "description": "Claude Code Voice Mic — Zero-dependency local voice dictation & audio transcription MCP server in 100+ languages with workspace filename spelling hints and Clean-Takes mode.",
-  "version": "1.2.2",
+  "name": "voice-mic",
+  "description": "Voice Mic — Zero-dependency local voice dictation & audio transcription MCP server in any language with workspace filename spelling hints and Clean-Takes mode.",
+  "version": "1.2.3",
   "author": {
     "name": "PrySky Labs",
     "url": "https://prysky.com"
@@ -10,7 +10,7 @@
   "repository": "https://github.com/PrySky-Labs/gemini-voice-mic",
   "license": "MIT",
   "mcpServers": {
-    "gemini-voice-mic": {
+    "voice-mic": {
       "command": "node",
       "args": [
         "${CLAUDE_PLUGIN_ROOT}/mcp/server.js"
