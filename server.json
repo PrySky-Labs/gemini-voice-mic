@@ -3,7 +3,7 @@
   "name": "io.github.PrySky-Labs/gemini-voice-mic",
   "title": "Voice Mic",
   "description": "Voice dictation & any-language audio transcription MCP server with code hints.",
-  "version": "1.2.3",
+  "version": "1.2.5",
   "websiteUrl": "https://prysky.com",
   "repository": {
     "url": "https://github.com/PrySky-Labs/gemini-voice-mic",
@@ -12,9 +12,9 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/PrySky-Labs/gemini-voice-mic/releases/download/v1.2.3/gemini-voice-mic.mcpb",
-      "version": "1.2.3",
-      "fileSha256": "92c8283cfc1dc1cc6252fad1d3172be634ac441d73108f63ae51b2b3ca223ea9",
+      "identifier": "https://github.com/PrySky-Labs/gemini-voice-mic/releases/download/v1.2.5/gemini-voice-mic.mcpb",
+      "version": "1.2.5",
+      "fileSha256": "35b8b7ef198e3deab92e0713afb7915b5b6dc14ca94cd450afc235fcfd2a7f89",
       "transport": {
         "type": "stdio"
       }
